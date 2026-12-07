@@ -1,6 +1,6 @@
 # Aprendizajes del medio
 
-_Última actualización: 2026-11-30._
+_Última actualización: 2026-12-07._
 
 
 ## Reglas para los agentes (Editor jefe, Analista de audiencia, Titulador)
