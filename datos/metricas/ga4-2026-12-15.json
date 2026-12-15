@@ -1,0 +1,12 @@
+{
+  "fuente": "ga4",
+  "fecha": "2026-12-15",
+  "actualizado": "2026-12-15T17:23:26.500Z",
+  "estado": "pendiente",
+  "mensaje": "Pendiente de conectar — ver el paso de Google Analytics de la guía",
+  "falta": [
+    "GOOGLE_SERVICE_ACCOUNT_JSON",
+    "GA4_PROPERTY_ID"
+  ],
+  "datos": null
+}
