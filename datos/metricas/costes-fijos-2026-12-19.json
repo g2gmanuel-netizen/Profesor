@@ -1,0 +1,29 @@
+{
+  "fuente": "costes-fijos",
+  "fecha": "2026-12-19",
+  "actualizado": "2026-12-19T02:56:06.320Z",
+  "estado": "ok",
+  "conceptos": [
+    {
+      "concepto": "Dominio (.es)",
+      "importe": 12,
+      "periodicidad": "anual"
+    },
+    {
+      "concepto": "Hosting (Cloudflare Pages / Vercel)",
+      "importe": 0,
+      "periodicidad": "mensual"
+    },
+    {
+      "concepto": "Proveedor de newsletter",
+      "importe": 0,
+      "periodicidad": "mensual"
+    },
+    {
+      "concepto": "Herramientas varias",
+      "importe": 0,
+      "periodicidad": "mensual"
+    }
+  ],
+  "moneda": "EUR"
+}
