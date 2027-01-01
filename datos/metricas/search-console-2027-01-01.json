@@ -1,0 +1,12 @@
+{
+  "fuente": "search-console",
+  "fecha": "2027-01-01",
+  "actualizado": "2027-01-01T04:25:35.101Z",
+  "estado": "pendiente",
+  "mensaje": "Pendiente de conectar — ver el paso de Google Search Console de la guía",
+  "falta": [
+    "GOOGLE_SERVICE_ACCOUNT_JSON",
+    "SEARCH_CONSOLE_SITE_URL"
+  ],
+  "datos": null
+}

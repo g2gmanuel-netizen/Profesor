@@ -1,0 +1,14 @@
+{
+  "fuente": "adsense",
+  "fecha": "2027-01-01",
+  "actualizado": "2027-01-01T04:25:35.101Z",
+  "estado": "pendiente",
+  "mensaje": "Pendiente de conectar — ver el paso de AdSense del panel de la guía",
+  "falta": [
+    "ADSENSE_OAUTH_CLIENT_ID",
+    "ADSENSE_OAUTH_CLIENT_SECRET",
+    "ADSENSE_REFRESH_TOKEN",
+    "ADSENSE_ACCOUNT_ID"
+  ],
+  "datos": null
+}
